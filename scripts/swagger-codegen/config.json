@@ -1,0 +1,5 @@
+{
+  "packageName": "Jamp.API",
+  "packageVersion": "1.0.0",
+  "apiModelsPath": "Jamp/Api/Models/"
+}
